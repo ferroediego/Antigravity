@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CHAINED UP!</string>
+    <string name="title_activity_main">CHAINED UP!</string>
+    <string name="package_name">com.chainedup.game</string>
+    <string name="custom_url_scheme">com.chainedup.game</string>
+</resources>

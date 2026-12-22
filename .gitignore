@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Android / Capacitor build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/captures/
+android/.idea/
+*.keystore
+*.jks
+
+# Local release binaries (published via GitHub Releases)
+releases/*.apk
+
+# OS / Editor
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/
